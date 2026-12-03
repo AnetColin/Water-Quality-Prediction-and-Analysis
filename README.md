@@ -1,21 +1,28 @@
-# Water Quality Prediction and Analysis
+# Water Quality Prediction and Analysis Using Machine Learning
 
 ## Project Overview
+The Water Quality Prediction and Analysis project uses machine learning techniques to predict whether water is potable (suitable for drinking) or non-potable based on its physical and chemical properties.
 
-Water Quality Prediction and Analysis is a Machine Learning classification project developed as part of the VOIS AICTE Batch 2 (2026–2027) internship programme.
-
-The project uses water quality measurements to predict whether a water sample is classified as potable (1) or non-potable (0).
+The project analyzes water quality parameters, performs data preprocessing and visualization, trains multiple classification models, and compares their performance to identify the best-performing model.
 
 ## Problem Statement
+Water quality depends on several physical and chemical parameters. Analyzing these parameters manually can be challenging. This project aims to develop a machine learning-based system that predicts water potability using these parameters and supports preliminary water quality assessment.
 
-Water quality depends on several chemical and physical properties. This project explores how machine learning algorithms can analyze these measurements and classify water samples based on their recorded potability labels.
+## Objectives
+- Analyze water quality data using exploratory data analysis.
+- Handle missing values and prepare the dataset.
+- Visualize relationships between water quality parameters.
+- Develop machine learning classification models.
+- Compare model performance using evaluation metrics.
+- Identify important features influencing predictions.
+- Demonstrate water potability prediction using a trained model.
 
 ## Dataset
+**Dataset:** `water_potability.csv`
 
-The dataset contains 3,276 water samples and 10 columns, including nine input features and one target variable.
+The dataset contains 3,276 records and 10 columns, including nine input features and one target variable.
 
-### Features
-
+### Input Features
 - pH
 - Hardness
 - Solids
@@ -26,72 +33,72 @@ The dataset contains 3,276 water samples and 10 columns, including nine input fe
 - Trihalomethanes
 - Turbidity
 
-**Target:** Potability (0 = Non-Potable, 1 = Potable)
+### Target Variable
+- Potability: 0 – Non-potable, 1 – Potable
 
 ## Technologies Used
-
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Scikit-learn
-- Jupyter Notebook
+- **Programming Language:** Python
+- **Development Environment:** Jupyter Notebook / Anaconda
+- **Data Processing:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Algorithms:** Logistic Regression, Decision Tree, Random Forest
+- **Hyperparameter Tuning:** GridSearchCV
+- **Model Saving:** Joblib
 
 ## Project Workflow
-
-1. Data Loading and Inspection
-2. Data Cleaning and Preprocessing
-3. Exploratory Data Analysis
-4. Data Visualization
-5. Machine Learning Model Training
-6. Model Evaluation
-7. Hyperparameter Tuning
-8. Feature Importance Analysis
-9. Sample Water Quality Prediction
-
-## Machine Learning Algorithms
-
-- Logistic Regression
-- Decision Tree
-- Random Forest
+1. Dataset loading and inspection
+2. Exploratory Data Analysis (EDA)
+3. Data preprocessing and missing-value handling
+4. Data visualization
+5. Train-test splitting
+6. Machine learning model development
+7. Model evaluation and comparison
+8. Hyperparameter tuning
+9. Feature importance analysis
+10. Sample prediction
 
 ## Model Performance
 
-The Tuned Random Forest achieved the following results on the test dataset:
+The following results were obtained on the held-out test dataset:
 
-| Metric | Score |
-|---|---:|
-| Accuracy | 67.84% |
-| Precision | 63.64% |
-| Recall | 41.02% |
-| F1-score | 49.88% |
+| Model | Accuracy | Precision | Recall | F1-Score |
+|---|---:|---:|---:|---:|
+| Logistic Regression | 52.44% | 41.46% | 53.12% | 46.58% |
+| Decision Tree | 59.45% | 47.97% | 46.09% | 47.01% |
+| Random Forest | 67.38% | 69.44% | 29.30% | 41.21% |
+| Tuned Decision Tree | 56.25% | 44.36% | 47.66% | 45.95% |
+| Tuned Random Forest | **67.84%** | 63.64% | **41.02%** | **49.88%** |
 
-The Tuned Random Forest achieved the highest test F1-score among the five evaluated models.
+The tuned Random Forest achieved the highest test accuracy and F1-score among the evaluated models.
 
-## Results
+## End Users
+- Water treatment plants
+- Environmental monitoring agencies
+- Government water supply departments
+- Researchers and scientists
+- Educational institutions and students
+- Water quality testing laboratories
 
-The project compares different classification algorithms and investigates the importance of individual water quality measurements in predicting potability.
+## Future Scope
+- Integration with real-time IoT water quality sensors.
+- Development of a web or mobile application.
+- Collection of larger and more diverse water quality datasets.
+- Exploration of advanced machine learning and deep learning techniques.
+- Integration of water quality reports and interactive dashboards.
+- Development of recommendations for possible water treatment methods.
 
 ## Limitations
+- The model's performance depends on the quality and size of the dataset.
+- Missing values and class imbalance may affect prediction performance.
+- Predictions are based on the parameters available in the dataset.
+- The model is intended for preliminary analysis and educational purposes, not as a replacement for certified laboratory testing.
 
-- The dataset contains missing values.
-- The target classes are imbalanced.
-- Model predictions are not perfectly accurate.
-- The dataset may not represent all real-world water sources and contaminants.
-
-**Disclaimer:** This project is intended for educational purposes and preliminary data analysis. Machine learning predictions cannot certify drinking-water safety or replace official laboratory testing.
-
-## Repository Structure
-
-- `dataset/` – Dataset used in the project
-- `notebooks/` – Jupyter Notebook containing the complete implementation
-- `models/` – Saved machine learning models
-- `results/` – Model comparison and feature importance results
-- `requirements.txt` – Project dependencies
-
-## Internship Programme
-
-VOIS AICTE Batch 2 (2026–2027)
+## Project Disclaimer
+This project is developed for educational and machine learning demonstration purposes. Its predictions should not be used as the sole basis for determining whether water is safe for human consumption. Official water quality testing must be conducted by certified laboratories.
 
 ## Author
+**Anet Colin Rockey**
 
-Anet Colin Rockey
+## Internship
+Developed as part of the **VOIS AICTE Internship Program – Batch 2 (2026–2027)**.
